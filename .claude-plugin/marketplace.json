@@ -3,6 +3,7 @@
   "owner": {
     "name": "zuvielejojos"
   },
+  "description": "zuvielejojos' creative strategist plugin for Claude Code.",
   "plugins": [
     {
       "name": "creative-strategist",
