@@ -1,81 +1,84 @@
-# Creative Strategist
+# creative strategist
 
-A Claude plugin that works like a creative strategist for any brand. It learns the brand once, then keeps everything you make on strategy and on voice.
+a claude plugin that does what i do all day at work: figure out how a brand sounds, what it should say, and then make it say that. over and over. without it starting to sound like a chatbot.
 
-## How it works
+i built it because i kept writing the same brand books, voice guides and strategy decks from scratch (and because at my day job i already turned our brand book into claude skills, so i figured: why not do it once, properly, for any brand). it's free. if you find any bugs, you can keep them <3
 
-Everything starts from one **brand workspace**, a folder per brand in your working folder:
+## start here
+
+install it (see below), open claude code in any folder and type:
+
+```
+/xray https://any-brand.com
+```
+
+yours, a client's, a brand you're secretly jealous of. a few minutes later you get a one-page report: how the brand sounds (with real quotes), where it sits next to 3 competitors, where it contradicts itself, 3 quick wins and 3 posts written in its voice.
+
+if it's your brand, the plugin can turn that report into a full brand workspace.
+
+## what's in it
+
+| command | what it does |
+|---|---|
+| `/xray <url>` | x-ray any brand from its website |
+| `/brand` | set up a brand, switch between brands (`new`, `switch`, `list`) |
+| `/strategy` | build the one-page strategy, or pressure-test the one you have |
+| `/voice` | build the brand's own voice skill from real posts (`build`), or check a draft (`check`) |
+| `/learn` | paste what you actually posted after editing the draft. the voice learns from what you changed |
+| `/brandbook` | a brand book in the brand's colours & fonts, as a web page and a pdf |
+| `/deck` | a strategy deck. storyline first, slides second, like it should be |
+| `/deslop` | checks anything for signs of ai, lets you pick what to fix, then asks you for the details only a human would know |
+
+you don't have to remember any of this. "does this sound like us?" or "make a brand book for the designer" works too.
+
+## how it works
+
+every brand gets its own folder:
 
 ```
 brands/
   acme-coffee/
     brand.md        what the brand is, who it's for, its story
-    strategy.md     the one-page baseline strategy
+    strategy.md     the one-page strategy
     voice/          the brand's own voice skill, built from real samples
     proof.md        facts you're allowed to say, with sources
     visual.md       colours, fonts, logo, image style
-    learnings.md    what worked and what didn't
+    learnings.md    what worked & what didn't
 ```
 
-Strategy feeds the voice, the voice feeds every post and deck, and results feed back into the strategy.
+the strategy feeds the voice, the voice feeds every post & deck, and what you learn goes back into the strategy. you set it up once and stop explaining your brand to claude every single time.
 
-## Start here
+## the de-slop step
 
-Type `/xray` and give it any brand's website: yours, a client's, or one you admire. A few minutes later you get a one-page report on its voice, positioning, competitors, gaps and quick wins, plus three posts in its voice. From there, the plugin can turn it into a full brand workspace.
+my biggest pet peeve with ai content is that you can smell it from 3 scrolls away. so before anything leaves the plugin it goes through a last check: a scanner that looks for the usual suspects ("delve", em dashes, "it's not x, it's y", the cream background with the orange accent that every claude-made page somehow has) plus a read for the stuff a scanner can't catch, like hedging or lines any competitor could have written.
 
-## Commands
+it shows you what it found, you pick what to fix, and then it asks you for 3 things it can't make up: a real number, a name, an opinion. that last part is the point. the list of tells (with sources) is in `skills/de-slop/references/tells.md` if you want to go down that rabbit hole.
 
-| Command | What it does |
-|---|---|
-| `/xray <url>` | X-ray any brand from its website |
-| `/brand [new\|switch\|list]` | Set up a brand, switch between brands, see what you have |
-| `/strategy` | Build or pressure-test the one-page strategy |
-| `/voice [build\|check]` | Build the brand's voice skill from real samples, or check a draft |
-| `/learn` | Paste what you actually posted: the voice learns from your edits |
-| `/brandbook` | Turn the workspace into a brand book (web page and PDF) |
-| `/deck` | Turn the strategy into a presentation: storyline first, then slides |
-| `/deslop` | Check anything for signs of AI and for sameness, fix what you pick, get human touches to add |
+if your brand says "seamless" on purpose (fair, if you sell zips), add it to `brands/<brand>/voice/allow.txt` and it stops complaining.
 
-You can also just ask in plain words ("does this sound like us?", "make a brand book for the designer").
-
-## Skills (0.3)
-
-| Skill | What it does |
-|---|---|
-| `brand-xray` | URL in, shareable one-page report out. Seeds a workspace if it's your brand |
-| `brand-intake` | Onboards a brand: reads what exists, interviews you for the gaps |
-| `strategy-baseline` | The one-page strategy: audience, insight, positioning, message house, pillars, competitors |
-| `voice-builder` | Turns real samples into a voice skill, asks what you always cut, upgrades an existing voice |
-| `voice-check` | Scores a draft for voice, channel, strategy, proof, AI tells and freshness |
-| `learn-from-edits` | Compares the draft with what you posted and turns repeated changes into rules |
-| `brand-book` | A brand book in the brand's colours and fonts, for whoever reads it |
-| `strategy-deck` | A ~12-slide strategy presentation, web deck with PDF export, or PowerPoint / Google Slides |
-| `de-slop` | The last step on everything: a scanner for AI tells (words, sentence shapes, em dashes, template design) plus an editor's read for hedging and sameness. Fixes what you pick, then asks for the details only you can add |
-| `brand-workspace` | The shared rules, the house style and the strategist's personality |
-
-## Nothing leaves looking like AI
-
-Every post, X-ray, brand book and deck goes through `de-slop` before you see it. It checks against a researched list of AI and Claude tells (`skills/de-slop/references/tells.md`), including design tells like the cream-and-terracotta "Claude look", and against your own past posts and rejected lines. Words your brand uses on purpose go in `brands/<brand>/voice/allow.txt`.
-
-The scanner also works on its own:
+the scanner also works on its own, on any text or html file:
 
 ```bash
-python3 skills/de-slop/scripts/scan.py draft.md --against brands/acme/voice/samples
+python3 skills/de-slop/scripts/scan.py draft.md
 ```
 
-## How it talks
+## how it talks to you
 
-Like a sharp strategist friend: direct, a bit dry, plain words, a recommendation instead of a menu. No hype, no jargon. See `skills/brand-workspace/references/personality.md`.
+like a strategist friend who has opinions: direct, a bit dry, plain words. it gives you a recommendation, not a menu of 7 options. no hype, no "let's crush it".
 
-## Install
+## install
 
-In Claude Code:
+in claude code:
 
 ```
-/plugin marketplace add <path-or-git-url-of-this-repo>
+/plugin marketplace add jojoschoen1999-beep/creative-strategist-plugin
 /plugin install creative-strategist@creative-strategist
 ```
 
-## Coming next
+the scanner needs python 3, which your mac already has.
 
-See [ROADMAP.md](ROADMAP.md).
+## what's next
+
+more deck types, a post writer, a content calendar & a few other ideas in [ROADMAP.md](ROADMAP.md). if you build something with it or it says something stupid about your brand, tell me: [@zuvielejojos](https://www.instagram.com/zuvielejojos/) on instagram.
+
+bisous, jojo
