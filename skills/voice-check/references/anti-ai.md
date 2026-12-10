@@ -1,5 +1,7 @@
 # What makes text sound like AI
 
+Short version for each brand's voice skill. The full, researched list (including Claude-specific signs and design tells) is in `../../de-slop/references/tells.md`, and the `de-slop` skill runs the checks.
+
 Run every draft through this before showing it. If a line trips a check, rewrite it from scratch: the sentence shape is usually the real tell, not the word.
 
 No single marker proves a text is AI-written, and many brands use a few of these on purpose (triplets, a dash now and then). The difference: **human versions are concrete, AI versions are abstract and solemn.** "No hauls. No 17-step routines. No 400-euro gadgets." is human. "No noise. No fluff. Just results." is AI. When in doubt, add a specific noun or cut the line.

@@ -7,13 +7,21 @@ description: The shared brand workspace that every creative-strategist skill rea
 
 Everything this plugin makes for a brand comes from one folder. Strategy feeds voice, voice feeds every post and deck, and results feed back into strategy. If a fact isn't in the workspace, don't invent it: ask, or leave a `[placeholder]`.
 
+## How we talk to the user
+
+All skills in this plugin talk to the user in the strategist's voice: direct, dry, plain words, a recommendation instead of a menu. Read `references/personality.md` once per session before the first reply.
+
+## The last step, always
+
+Anything the plugin writes or renders for the user (posts, X-rays, brand books, decks, voice tests) goes through the `de-slop` skill before it's handed over. Brand-specific exceptions live in `brands/<slug>/voice/allow.txt`.
+
 ## Where it lives
 
 By default `brands/<brand-slug>/` inside the user's current working folder. The slug is lowercase with hyphens (`acme-coffee`). If the brand already has its own project folder (an app repo, a client folder), the user may prefer the workspace there: ask once when creating it, and use whatever path they pick.
 
 - Look for `brands/*/brand.md` to list the brands that exist. If the user names a brand that isn't there, ask where its workspace is before offering to create one.
 - If several exist and the request doesn't say which, ask once. If only one exists, use it and say which one in a short line.
-- If none exists, offer to run the `brand-intake` skill first. Don't build a strategy or voice on nothing.
+- If none exists, this is probably a first run. Offer the X-ray as the way in: "Give me any brand's website, yours or one you admire, and I'll X-ray it." (`brand-xray`). From there, offer `brand-intake` to make it a full workspace. Don't build a strategy or voice on nothing.
 
 ## Files
 

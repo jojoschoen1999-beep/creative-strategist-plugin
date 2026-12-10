@@ -65,7 +65,7 @@ The skill's `name` is `<slug>-voice`. Its `description` must say **when** to use
 
 1. Pick 3 briefs the brand would actually get (one per main channel).
 2. Write each one using only the new voice skill.
-3. Run `voice-check` on each.
+3. Run `voice-check` on each, then `de-slop`. If the de-slop scan keeps finding the same tell, add a rule against it to the voice skill.
 4. Show the user the 3 drafts next to one real sample. Ask: "Which lines sound like you, which don't?"
 5. Fix the skill (not just the drafts) based on their answer. Repeat once if needed.
 

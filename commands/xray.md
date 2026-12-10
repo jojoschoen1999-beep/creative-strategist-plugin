@@ -1,0 +1,7 @@
+---
+description: X-ray any brand from its website. A one-page report on voice, positioning, competitors, gaps and quick wins.
+argument-hint: <website URL> [instagram or linkedin handle]
+---
+Use the brand-xray skill on: $ARGUMENTS
+
+If no URL was given, ask for one in a single short line: any brand works (theirs, a client's, or one they admire).

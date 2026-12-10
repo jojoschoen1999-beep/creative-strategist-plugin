@@ -1,7 +1,7 @@
 {
   "name": "creative-strategist",
-  "version": "0.1.1",
-  "description": "A creative strategist for any brand: onboard a brand, build a custom voice skill from real samples, check drafts against it, and set a one-page baseline strategy that every deck, post and brief builds on.",
+  "version": "0.3.0",
+  "description": "A creative strategist for any brand: X-ray any brand from its website, build a voice skill that learns from your edits, set a one-page strategy, turn it into a brand book and a deck, and de-slop everything so it doesn't read or look like AI.",
   "author": {
     "name": "zuvielejojos"
   },

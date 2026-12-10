@@ -10,6 +10,7 @@ description: Check a draft against a brand's voice skill, strategy and proof poi
 1. The brand's voice skill: `brands/<slug>/voice/SKILL.md` and its `references/` (see `brand-workspace` to find the brand). If there's no voice skill, check against `strategy.md` and the samples in `voice/samples/`, and say the check is rough until `voice-builder` has run.
 2. `strategy.md` (pillars, we are / we are not) and `proof.md` (to check claims).
 3. The brand's `voice/references/anti-ai.md` if it exists, otherwise `references/anti-ai.md` in this skill.
+4. For the **Human** and **Fresh** scores, run the `de-slop` scanner (`../de-slop/scripts/scan.py`) with `--against brands/<slug>/voice/samples` and the brand's `voice/allow.txt`, and use its findings.
 
 ## Check
 

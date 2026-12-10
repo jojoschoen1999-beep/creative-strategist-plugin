@@ -7,8 +7,8 @@
     {
       "name": "creative-strategist",
       "source": "./",
-      "description": "Brand intake, voice builder, voice check and baseline strategy. Decks, posts, briefs and a creative director agent follow.",
-      "version": "0.1.1"
+      "description": "Brand X-ray, a voice that learns from your edits, voice check, baseline strategy, brand book, strategy deck, and a de-slop check on everything.",
+      "version": "0.3.0"
     }
   ]
 }
