@@ -30,6 +30,10 @@ Read, in this order, and stop when you have enough (about 10 pages total):
 5. Blog, newsletter or press: the 2 or 3 most recent
 6. Social: if the user gave a handle, or the site links one, read what's publicly visible (bio and recent post text). If a platform blocks reading, say so and move on: never log in, never get around a block.
 
+Many sites hide their best text behind clicks: tabs, accordions, "open this file" windows, carousels. If you can run script in the page, read the whole page text (all of `document.body`), not only what's on screen; otherwise open those parts one by one. Count repeated words across all pages you read, not by feel.
+
+Only use what's public. If you happen to know something private about the brand (from the user's files or this conversation), you may raise it with the user, but mark it in the report as not from the public pages.
+
 Keep notes in a scratch file: the URL of each page, the lines worth quoting (exact text), claims and numbers, prices, the words the brand repeats, and the colours and fonts if visible (from the page's CSS).
 
 ## 2. Find competitors
