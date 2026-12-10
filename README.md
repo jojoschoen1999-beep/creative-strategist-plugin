@@ -66,6 +66,15 @@ python3 skills/de-slop/scripts/scan.py draft.md
 
 like a strategist friend who has opinions: direct, a bit dry, plain words. it gives you a recommendation, not a menu of 7 options. no hype, no "let's crush it".
 
+## what it runs & what it reads
+
+so you know exactly what's happening on your machine:
+
+- `/xray` and brand setup read the public pages of the brand you give it, with whatever web tools your claude already has. no logins, no getting around blocks.
+- the de-slop scanner is a small python script (`skills/de-slop/scripts/scan.py`) that only reads the files you point it at. no internet, nothing to install.
+- the brand book and deck can be saved as pdf with the chrome on your computer, if you have it.
+- everything it makes is saved in a `brands/` folder where you're working. nothing gets sent anywhere, and there are no accounts, no tracking, no servers of mine.
+
 ## install
 
 in claude code:
