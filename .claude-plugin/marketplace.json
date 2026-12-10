@@ -1,0 +1,14 @@
+{
+  "name": "creative-strategist",
+  "owner": {
+    "name": "zuvielejojos"
+  },
+  "plugins": [
+    {
+      "name": "creative-strategist",
+      "source": "./",
+      "description": "Brand intake, voice builder, voice check and baseline strategy. Decks, posts, briefs and a creative director agent follow.",
+      "version": "0.1.0"
+    }
+  ]
+}
