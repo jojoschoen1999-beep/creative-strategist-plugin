@@ -58,7 +58,7 @@ Be honest. If the brand is generic, say so kindly and specifically. If it's grea
 
 ## 4. Build the report
 
-Fill `templates/xray-report.html`:
+Fill the page in `templates/xray-report.md` (copy the HTML out of its code block):
 
 - Replace every `{{…}}` placeholder; delete blocks you have no evidence for rather than filling them with guesses.
 - Follow `../brand-workspace/references/house-style.md`. Set `--accent` to the brand's main colour and `--display` / `--sans` to the brand's fonts (from the site's CSS) if you found them, with the fallbacks kept. Otherwise leave the neutral defaults.
@@ -71,7 +71,7 @@ Save it as `brands/<slug>/xray-YYYY-MM-DD.html` if the brand has (or gets) a wor
 
 ## 5. De-slop
 
-Run the `de-slop` skill on the finished HTML before showing it: the scanner for mechanical and design tells, then a sceptical read. Fix what the user picks. The three posts in the brand's voice need it most.
+Run the `de-slop` skill on the finished HTML before showing it: the scan for mechanical and design tells, then a sceptical read. Fix what the user picks. The three posts in the brand's voice need it most.
 
 ## 6. Hand over
 

@@ -13,7 +13,7 @@ The X-ray, the brand book and the strategy deck share one quiet base so the bran
 
 ## What the base avoids on purpose
 
-These are the most recognised signs of an AI-made page in 2026 (see `../../de-slop/references/tells.md`, section 5). The de-slop scanner flags them:
+These are the most recognised signs of an AI-made page in 2026 (see `../../de-slop/references/tells.md`, section 5). The de-slop check flags them:
 
 - Small all-caps, widely spaced labels; monospace labels; middle-dot (·) separators
 - "01, 02, 03" on sections that aren't a sequence; a big number with a small label as decoration

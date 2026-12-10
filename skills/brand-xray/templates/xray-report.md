@@ -1,3 +1,8 @@
+# Template: the X-ray report
+
+The page to fill for the X-ray report. Copy everything inside the code block below into a new `.html` file, replace each `{{placeholder}}`, and save it where the skill says. It's one self-contained page: no external requests, light and dark mode, print styles.
+
+````html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -236,3 +241,4 @@
 </div>
 </body>
 </html>
+````

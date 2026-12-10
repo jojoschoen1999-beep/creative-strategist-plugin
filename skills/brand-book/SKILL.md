@@ -26,7 +26,7 @@ One question: "Who's reading this?" It changes what goes in:
 
 ## 3. Build it
 
-Fill `templates/brand-book.html`:
+Fill the page in `templates/brand-book.md` (copy the HTML out of its code block):
 
 - **Cover:** brand name, one-line description, date, version, "Draft" if it is one.
 - **Who we are:** the one-sentence description, origin story (short), who it's for.

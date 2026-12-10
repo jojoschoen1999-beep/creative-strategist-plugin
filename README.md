@@ -50,17 +50,11 @@ the strategy feeds the voice, the voice feeds every post & deck, and what you le
 
 ## the de-slop step
 
-my biggest pet peeve with ai content is that you can smell it from 3 scrolls away. so before anything leaves the plugin it goes through a last check: a scanner that looks for the usual suspects ("delve", em dashes, "it's not x, it's y", the cream background with the orange accent that every claude-made page somehow has) plus a read for the stuff a scanner can't catch, like hedging or lines any competitor could have written.
+my biggest pet peeve with ai content is that you can smell it from 3 scrolls away. so before anything leaves the plugin it goes through a last check against a list of the usual suspects ("delve", em dashes, "it's not x, it's y", the cream background with the orange accent that every claude-made page somehow has) plus a read for the stuff a list can't catch, like hedging or lines any competitor could have written.
 
 it shows you what it found, you pick what to fix, and then it asks you for 3 things it can't make up: a real number, a name, an opinion. that last part is the point. the list of tells (with sources) is in `skills/de-slop/references/tells.md` if you want to go down that rabbit hole.
 
 if your brand says "seamless" on purpose (fair, if you sell zips), add it to `brands/<brand>/voice/allow.txt` and it stops complaining.
-
-the scanner also works on its own, on any text or html file:
-
-```bash
-python3 skills/de-slop/scripts/scan.py draft.md
-```
 
 ## how it talks to you
 
@@ -71,7 +65,6 @@ like a strategist friend who has opinions: direct, a bit dry, plain words. it gi
 so you know exactly what's happening on your machine:
 
 - `/xray` and brand setup read the public pages of the brand you give it, with whatever web tools your claude already has. no logins, no getting around blocks.
-- the de-slop scanner is a small python script (`skills/de-slop/scripts/scan.py`) that only reads the files you point it at. no internet, nothing to install.
 - the brand book and deck can be saved as pdf with the chrome on your computer, if you have it.
 - everything it makes is saved in a `brands/` folder where you're working. nothing gets sent anywhere, and there are no accounts, no tracking, no servers of mine.
 
@@ -84,7 +77,6 @@ in claude code:
 /plugin install creative-strategist@creative-strategist
 ```
 
-the scanner needs python 3, which your mac already has.
 
 ## what's next
 

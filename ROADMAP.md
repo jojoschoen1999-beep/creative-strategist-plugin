@@ -23,7 +23,8 @@
 
 ## v0.3: de-slop (done)
 - [x] Researched list of AI and Claude tells, text and design, with sources
-- [x] Scanner script: words, phrases, sentence shapes, rhythm, formatting, design chrome, repeats of past and rejected lines, brand allow list
+- [x] Scan checklist: words, phrases, sentence shapes, rhythm, formatting, design chrome, repeats of past and rejected lines, brand allow list
+- [ ] Bring back the Python scanner as an optional tool once the directory accepts scripts from this account (it was removed for the directory: only text and images are allowed)
 - [x] `de-slop` skill and `/deslop`: scan, editor's read, user picks fixes, then 3 human touches to add
 - [x] De-slop is the final step of X-ray, brand book, deck, voice check and voice builder tests
 - [x] House style cleaned of its own tells (tracked caps labels, mono, middle dots, section numbers, Inter, orange default accent)

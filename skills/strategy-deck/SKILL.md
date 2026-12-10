@@ -42,7 +42,7 @@ Show the storyline as a numbered list of headlines and get a yes before building
 
 ## 3. Build
 
-**Web deck (default):** fill `templates/strategy-deck.html`.
+**Web deck (default):** fill the page in `templates/strategy-deck.md` (copy the HTML out of its code block).
 - One `<section class="slide">` per slide. Use the layouts in the template (statement, split, three columns, table, big quote). Don't invent new ones per slide: consistency is what makes it look designed.
 - Follow `../brand-workspace/references/house-style.md`: set `--accent`, `--display` and `--text` from `visual.md`, keep the fallbacks. Use the dark slide style for the insight, the proposition and the ask, and nowhere else. Use `<mark>` only on the proposition slide.
 - Max ~40 words of body text per slide, apart from the headline. If it needs more, it's two slides or speaker notes.

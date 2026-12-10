@@ -11,30 +11,25 @@ Talk to the user in the strategist's voice (`../brand-workspace/references/perso
 
 ## What it checks
 
-1. **Mechanical tells**: words, phrases, sentence shapes, punctuation, formatting, and for pages: fonts, colours and template chrome. The scanner finds these.
-2. **Posture**: what the scanner can't see. Hedging, both-sides balance when an opinion was asked for, structure for its own sake, explaining the joke, a summary that repeats itself, praise without detail.
+1. **Mechanical tells**: words, phrases, sentence shapes, punctuation, formatting, and for pages: fonts, colours and template chrome. Step 1 counts these.
+2. **Posture**: what a word count can't see. Hedging, both-sides balance when an opinion was asked for, structure for its own sake, explaining the joke, a summary that repeats itself, praise without detail.
 3. **Uniqueness**: could a competitor sign this? Does it repeat a past post, a sample, a rejected line, or one of the plugin's own template phrases? Is a batch all the same shape?
 
 The full list, with sources and caveats, is `references/tells.md`. Read it once per session before the first check.
 
 ## 1. Scan
 
-Run the scanner on the output (copy as .md/.txt, or the rendered .html):
+Go through `references/tells.md` section by section against the output (the copy, or the HTML and CSS of a rendered page) and note every hit with its line. Be literal, like a script would be:
 
-```bash
-python3 "<this skill's folder>/scripts/scan.py" <file> \
-  --allow-file brands/<slug>/voice/allow.txt \
-  --against brands/<slug>/voice/samples
-```
-
-- `--against` points at the brand's samples (which include `off/`, the rejected lines). Leave it out if there's no workspace.
-- `--allow-file` lists words and shapes the brand uses on purpose (one per line). Create it from the voice skill the first time: e.g. bro-star's "you're not X. you're Y." call-outs, or a brand that really does say "seamless" about its zips. If the brand voice and the tells list disagree, **the brand voice wins**.
-- For text that only exists in the chat, write it to a scratch file first.
-- If Python isn't available, do the same checks by reading against `references/tells.md`.
+- Count, don't guess: em dashes, words from the vocabulary lists, "not X, it's Y" shapes, triplets, bold-label bullets, exclamation marks, Title Case headings, placeholders left in.
+- Rhythm: are most sentences about the same length? Do paragraphs all have the same shape?
+- For pages: check the fonts, colours and labels against section 5 (design tells).
+- Repeats: compare the lines with `brands/<slug>/voice/samples/`, including `off/` (the rejected lines). A near-repeat of a rejected line counts as high.
+- Skip anything listed in `brands/<slug>/voice/allow.txt`: words and shapes the brand uses on purpose (one per line). Create it from the voice skill the first time, e.g. bro-star's "you're not X. you're Y." call-outs, or a brand that really does say "seamless" about its zips. If the brand voice and the tells list disagree, **the brand voice wins**.
 
 ## 2. Read it like a sceptical editor
 
-The scanner is a first pass. Then read the whole piece yourself and look for:
+The scan is a first pass. Then read the whole piece yourself and look for:
 
 - **Posture** (see above). The hedging and over-structuring are the most typical Claude habits, and no regex catches them well.
 - **Generic lines**: any sentence without a name, number, place, date, price or concrete object that could be cut without loss.
@@ -67,7 +62,7 @@ Show a short, numbered list, most important first, max 10 items. For each: the l
 - Rewrite the sentence shape, not just the word. Swapping "pivotal" for "key" fixes nothing.
 - Cut before you add. Most AI tells disappear when the padding goes.
 - Keep the brand voice. Run `voice-check` afterwards if the fixes touched more than a third of the text.
-- Re-run the scanner on the fixed version and show the before/after counts in one line: "14 signs → 2 (both on the allow list)."
+- Scan the fixed version again and show the before/after counts in one line: "14 signs → 2 (both on the allow list)."
 
 ## 5. Add what only a human can add
 
