@@ -19,7 +19,7 @@ brands/
 
 Strategy feeds the voice, the voice feeds every post and deck, and results feed back into the strategy.
 
-## Skills in this version (0.1)
+## Skills in this version (0.1.1)
 
 | Skill | What it does | Try saying |
 |---|---|---|

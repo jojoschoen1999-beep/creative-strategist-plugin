@@ -20,15 +20,19 @@ Ask the user for everything at once, in one message, and say that "none" is a fi
 - Website URL
 - Social handles (which channels matter most)
 - 10 to 30 pieces of writing the brand is proud of: posts, newsletters, emails, website copy, scripts. Real ones, not what they wish they sounded like.
-- 2 to 5 pieces they think missed the mark (optional, but very useful for the voice)
+- **Product copy**: app or website UI text, onboarding, notifications, packaging, menus, error messages. For product brands this is often the richest voice material, and it may sit in a code or content file: ask where.
+- 2 to 5 pieces they think missed the mark, and any lines or drafts they rejected (very useful for the voice: what a brand cuts says more than what it keeps)
 - Brand guidelines, pitch deck or any strategy document
+- Existing content plans or routines (posting schedule, pillars, formats)
+- An existing voice guide or voice skill, if there is one
 - Logo and colours, if no guidelines
 
 Read what they give:
 
 - **Website and public pages:** fetch them if web tools are available. Note the claims made, the products, the prices, the tone. Record the URL and date in `brand.md` under Sources.
 - **Files:** read them in full before using them.
-- **Writing samples:** save each one, unedited, as `voice/samples/NN-<channel>-<short-name>.md`, with a header line saying where it's from, its date and, if known, how it performed. Keep the "missed the mark" ones in `voice/samples/off/`.
+- **Writing samples:** save each one, unedited, as `voice/samples/NN-<channel>-<short-name>.md`, with a header line saying where it's from, its date, **who wrote it** (the founder, the team, an agency, AI-drafted and approved) and, if known, how it performed. Keep the "missed the mark" and rejected ones in `voice/samples/off/`, with the reason if known.
+- **Existing rules** (guidelines, content routines, a voice guide): summarise them into the matching workspace file and link to the original. Don't copy a whole guide in. If a voice skill exists, note it in `brand.md`: `voice-builder` will upgrade it rather than start over.
 
 ## 3. Interview for the gaps
 

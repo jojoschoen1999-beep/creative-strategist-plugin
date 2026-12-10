@@ -14,6 +14,21 @@ A voice skill only works if it's built from **evidence**: real sentences the bra
 - Samples must be the brand's real writing. Don't use AI-written copy as a sample unless the user says it's approved and representative.
 - "Off" samples (`voice/samples/off/`) are pieces the user thinks missed. They're gold for the "what's not us" section.
 - If one person writes as themselves (a founder voice), that's a different voice from the brand account. Build two skills if both exist.
+- **Check who wrote what.** If many samples were AI-drafted and approved, they will be neater and more formulaic than the human ones, and they'll outnumber them. Treat human-written lines as the voice and approved AI lines as "allowed". Never let the approved-AI layer set the core move.
+
+## 1b. Ask what gets cut
+
+Samples only show what the brand kept. The most important rules are often about what it throws away, and rejected drafts are usually deleted. Before analysing, ask the user (skip what the off samples already answer):
+
+- "When you reject a line or a draft, what's usually wrong with it?" Ask for 3 real examples if they remember any.
+- "Which kinds of jokes, words or structures do you always cut?"
+- "Any limits from the platform or audience?" (age rating, regulated claims, what a store or social network allows, words that are fine in one channel but not another)
+
+Write the answers into the "What's not" section with their examples. If the user can't answer now, say that the voice will be weaker on what to avoid, and mark it in the skill.
+
+## 1c. If a voice guide or skill already exists
+
+Don't read it before you analyse. Build from the samples first, then compare with the existing one and show the user a short table: what both have, what only the old one has, what only the new one has, and where they contradict. Propose a merged version; the existing rules win on contradictions unless the user says otherwise. Building blind first is what makes the comparison useful: it shows which rules the samples support and which live only in someone's head.
 
 ## 2. Analyse
 
@@ -29,7 +44,9 @@ Read every sample in full. Take notes in a scratch file, not in chat. For each d
 - **Humour.** Type (self-roast, dry, absurd, puns, none) and how often.
 - **Specificity.** Do they name things (brands, places, numbers) or stay general?
 - **Stance.** Do they take sides? What do they make fun of? What do they never joke about?
-- **Per channel.** How LinkedIn differs from Instagram, newsletter, website, email. Length, structure, emoji, formality.
+- **Per channel and per format.** How LinkedIn differs from Instagram, newsletter, website, email, and for product brands how a notification differs from a button, a hint or a store page. Length, structure, emoji, formality.
+- **Formulas.** Sentence shapes that repeat ("X is not a personality", "we get it, you…"). Count them. A few formulas are part of a voice; a batch made only of them reads as a machine. Write a cap into the skill.
+- **Point of view.** Who or what the brand makes fun of, admires or argues against. Patterns describe the surface; the point of view explains why a line is in or out.
 - **Off samples.** What exactly makes them feel wrong.
 
 Then compare with `strategy.md` (if it exists), especially "we are / we are not". If the samples contradict the strategy, tell the user and ask which one leads.
@@ -59,3 +76,5 @@ The voice lives in the workspace either way. Offer to also install it as a stand
 ## Updating a voice
 
 When new samples come in or the user corrects a draft ("we'd never say that"), add the lesson to the voice skill as a rule with the example, and a dated line to `learnings.md`. Corrections from the user are the best training data you'll get: never let one go unrecorded.
+
+Every line or draft the user rejects goes into `voice/samples/off/` with the date and the reason if they gave one. Never propose a rejected line again. The generated skill should say this too.

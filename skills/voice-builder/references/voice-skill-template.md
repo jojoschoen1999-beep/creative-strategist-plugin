@@ -48,8 +48,20 @@ Run `references/anti-ai.md` on every draft before showing it.
 - **Flag:** <claims that need proof from proof.md, sensitive topics>
 - Show the edited version in full, then a short list of what changed.
 
+## Proposing new copy
+
+- Write more options than needed and mark them as proposals.
+- Max <N> lines per formula in a batch.
+- Never propose anything in `voice/samples/off/`.
+- Save every rejected line there, with the reason.
+
+## Limits
+
+<Age rating, platform rules, regulated claims, words that are fine in one channel but not another.>
+
 ## What's not <Brand>
 
+- <What the brand always cuts, from the interview, with examples>
 - <Concrete anti-patterns, each with an example of the wrong version>
 - <From the off samples>
 - <From the strategy's "we are not" column>

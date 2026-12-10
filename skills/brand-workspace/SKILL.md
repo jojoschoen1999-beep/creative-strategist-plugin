@@ -9,9 +9,9 @@ Everything this plugin makes for a brand comes from one folder. Strategy feeds v
 
 ## Where it lives
 
-`brands/<brand-slug>/` inside the user's current working folder. The slug is lowercase with hyphens (`acme-coffee`).
+By default `brands/<brand-slug>/` inside the user's current working folder. The slug is lowercase with hyphens (`acme-coffee`). If the brand already has its own project folder (an app repo, a client folder), the user may prefer the workspace there: ask once when creating it, and use whatever path they pick.
 
-- Look for `brands/*/brand.md` to list the brands that exist.
+- Look for `brands/*/brand.md` to list the brands that exist. If the user names a brand that isn't there, ask where its workspace is before offering to create one.
 - If several exist and the request doesn't say which, ask once. If only one exists, use it and say which one in a short line.
 - If none exists, offer to run the `brand-intake` skill first. Don't build a strategy or voice on nothing.
 

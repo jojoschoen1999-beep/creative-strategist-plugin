@@ -22,9 +22,10 @@ Score each dimension from 1 to 5 and quote the lines that cost points:
 | **Strategy** | Does it serve a content pillar and the proposition? Does it break a "we are not"? |
 | **Specificity** | Concrete names, numbers, details, or generic categories? |
 | **Proof** | Is every claim in `proof.md`? Anything marked UNVERIFIED or not there at all? |
-| **Human** | Does it pass the anti-AI checklist? |
+| **Human** | Does it pass the anti-AI checklist? Is a batch varied, or all the same formula? |
+| **Fresh** | Is it a repeat (or near-repeat) of a recent post, an existing line, or anything in `voice/samples/off/`? Check the samples and recent content plans. |
 
-A 5 means "publish as is". Be strict: most first drafts are 3s.
+A 5 means "publish as is". Be strict: most first drafts are 3s. Be strictest with copy written earlier in this same conversation: it's easy to grade your own work kindly. If you wrote it, say so in the verdict.
 
 ## Report
 
