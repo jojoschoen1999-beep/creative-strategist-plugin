@@ -1,6 +1,6 @@
 ---
 name: strategy-deck
-description: Turn a brand's strategy.md into a presentation of about 12 slides to present to a team, client, partner or investor. Writes the storyline first (one sentence per slide that carries the argument), agrees it with the user, then builds the slides in the brand's colours and fonts as a self-contained web deck with keyboard navigation and a PDF export, or hands the storyline to a PowerPoint or Google Slides skill if the user wants that format. Use when the user asks for a strategy deck, "present the strategy", "slides for the strategy", "pitch our positioning", "a deck for the client/board/team" about the brand strategy.
+description: Turn a brand's strategy.md into a presentation of about 12 slides to present to a team, client, partner or investor. Writes the storyline first (one sentence per slide that carries the argument), agrees it with the user, then builds the slides in the brand's colours and fonts as a self-contained deck page with keyboard navigation and a PDF export, or hands the storyline to a PowerPoint or Google Slides skill if the user wants that format. Use when the user asks for a strategy deck, "present the strategy", "slides for the strategy", "pitch our positioning", "a deck for the client/board/team" about the brand strategy.
 ---
 
 # Strategy deck
@@ -52,7 +52,7 @@ Show the storyline as a numbered list of headlines and get a yes before building
 
 Save as `brands/<slug>/strategy-deck-YYYY-MM-DD.html`. Save a PDF too if you can print pages to PDF (as in `brand-book`), which prints one slide per page at 16:9.
 
-**PowerPoint or Google Slides:** if a skill for that format is available in this session, use it with the agreed storyline, the brand's colours and fonts, and the same one-point-per-slide rule. If none is available, build the web deck and say how to import the PDF.
+**PowerPoint or Google Slides:** if a skill for that format is available in this session, use it with the agreed storyline, the brand's colours and fonts, and the same one-point-per-slide rule. If none is available, build the deck page and say how to import the PDF.
 
 ## 4. De-slop
 

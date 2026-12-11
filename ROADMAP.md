@@ -15,10 +15,10 @@
 - [x] Voice check: new "fresh" dimension, stricter with its own drafts
 
 ## v0.2: the cool stuff (done)
-- [x] **Brand X-ray** (`/xray`): any website in, one-page report out. Also the first-run experience instead of a sample brand
+- [x] **Brand X-ray** (`/xray`): any homepage in, one-page report out. Also the first-run experience instead of a sample brand
 - [x] **Learn from edits** (`/learn`): the voice gets sharper every time it's used
-- [x] **Brand book** (`/brandbook`): web page + PDF in the brand's look
-- [x] **Strategy deck** (`/deck`): storyline first, web deck with PDF export
+- [x] **Brand book** (`/brandbook`): one page + PDF in the brand's look
+- [x] **Strategy deck** (`/deck`): storyline first, deck page with PDF export
 - [x] Short commands and the strategist's personality
 
 ## v0.3: de-slop (done)

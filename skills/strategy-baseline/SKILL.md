@@ -19,7 +19,7 @@ Work through the sections of `../brand-workspace/templates/strategy.md` in this 
 
 1. **Problem.** Ask what the business needs (more sign-ups, higher price, new market) and what the customer's problem is. Write both.
 2. **Audience.** Push for one specific person, not "women 25–45". Ask what they're trying to do and what's in the way. If the user has real customer words (reviews, DMs, sales calls, support tickets), use them: they're worth more than any guess.
-3. **Competitors.** List 3 to 5, including the "do nothing" or "do it yourself" option. For each, write what it owns in people's heads in a few words. If web search is available, look at their sites and social channels and quote what you find; say what you looked at.
+3. **Competitors.** List 3 to 5, including the "do nothing" or "do it yourself" option. For each, write what it owns in people's heads in a few words. If search is available, look at their homepages and social channels and quote what you find; say what you looked at.
 4. **Insight.** Draft 3 options, then pick one with the user. Test each one:
    - Is it about the audience, not the product?
    - Would they recognise themselves in it?

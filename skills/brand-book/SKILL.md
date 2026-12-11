@@ -1,6 +1,6 @@
 ---
 name: brand-book
-description: Turn a brand workspace into a polished brand book to share with a team, a client or a freelancer: one self-contained web page (and a PDF if possible) covering who the brand is, the one-page strategy, the voice with do's, don'ts and examples, the visual identity with colour swatches and type, and the proof points. Use when the user asks for a brand book, brand guidelines, a brand guide, a style guide, "something I can send to the designer/agency/new hire", or wants to share the strategy and voice with someone.
+description: Turn a brand workspace into a polished brand book to share with a team, a client or a freelancer: one self-contained page (and a PDF if possible) covering who the brand is, the one-page strategy, the voice with do's, don'ts and examples, the visual identity with colour swatches and type, and the proof points. Use when the user asks for a brand book, brand guidelines, a brand guide, a style guide, "something I can send to the designer/agency/new hire", or wants to share the strategy and voice with someone.
 ---
 
 # Brand book

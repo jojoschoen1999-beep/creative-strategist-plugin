@@ -28,7 +28,7 @@ A brand that really uses one of these (its colours are cream and orange, its fon
 
 | Variable | From | Used for |
 |---|---|---|
-| `--accent` | the brand's main colour (`visual.md`, or the site in an X-ray) | Fills only: the small dot, slider markers, the marker under positioning blanks, swatches. Never text, never a full background, so light and dark colours both work. Neutral grey if there's no clear colour |
+| `--accent` | the brand's main colour (`visual.md`, or the brand's pages in an X-ray) | Fills only: the small dot, slider markers, the marker under positioning blanks, swatches. Never text, never a full background, so light and dark colours both work. Neutral grey if there's no clear colour |
 | `--display` | the brand's headline font | Headlines. Brand font first, fallback stack kept |
 | `--text` / `--sans` | the brand's body font | Body text. Same rule |
 

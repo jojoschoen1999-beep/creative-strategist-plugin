@@ -21,7 +21,7 @@ By default `brands/<brand-slug>/` inside the user's current working folder. The 
 
 - Look for `brands/*/brand.md` to list the brands that exist. If the user names a brand that isn't there, ask where its workspace is before offering to create one.
 - If several exist and the request doesn't say which, ask once. If only one exists, use it and say which one in a short line.
-- If none exists, this is probably a first run. Offer the X-ray as the way in: "Give me any brand's website, yours or one you admire, and I'll X-ray it." (`brand-xray`). From there, offer `brand-intake` to make it a full workspace. Don't build a strategy or voice on nothing.
+- If none exists, this is probably a first run. Offer the X-ray as the way in: "Give me any brand's homepage, yours or one you admire, and I'll X-ray it." (`brand-xray`). From there, offer `brand-intake` to make it a full workspace. Don't build a strategy or voice on nothing.
 
 ## Files
 

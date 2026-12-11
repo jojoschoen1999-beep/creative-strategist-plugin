@@ -30,4 +30,4 @@ Business goals first, then brand and marketing goals.
 Budget, team size, legal or regulated topics, words that can't be used, things that went badly before.
 
 ## Sources
-What this file was built from (website, interview, decks, posts), with dates.
+What this file was built from (homepage, interview, decks, posts), with dates.

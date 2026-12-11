@@ -7,7 +7,7 @@ Copy this structure into `brands/<slug>/voice/SKILL.md`. Replace every `<…>`. 
 ```markdown
 ---
 name: <slug>-voice
-description: Tone of voice for <Brand> (<one-line what the brand is>), built from <N> real samples (<channels>). Use whenever you write, rewrite, edit or review anything <Brand> publishes on <channels>: <kinds of text, e.g. posts, captions, newsletters, website copy, emails, slide text, ads>. Also use when asked "does this sound like <Brand>?". NOT for <other brands / the founder's personal account / internal docs>.
+description: Tone of voice for <Brand> (<one-line what the brand is>), built from <N> real samples (<channels>). Use whenever you write, rewrite, edit or review anything <Brand> publishes on <channels>: <kinds of text, e.g. posts, captions, newsletters, homepage copy, emails, slide text, ads>. Also use when asked "does this sound like <Brand>?". NOT for <other brands / the founder's personal account / internal docs>.
 ---
 
 # <Brand> voice

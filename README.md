@@ -6,7 +6,7 @@ i built it because i kept writing the same brand books, voice guides and strateg
 
 ## start here
 
-add it to claude code, open any folder, type `/xray` and paste a brand's website.
+type `/xray` in claude code and paste a brand's homepage.
 
 yours, a client's, a brand you're secretly jealous of. a few minutes later you get a one-page report: how the brand sounds (with real quotes), where it sits next to 3 competitors, where it contradicts itself, 3 quick wins and 3 posts written in its voice.
 
@@ -16,7 +16,7 @@ if it's your brand, the plugin can turn that report into a full brand workspace.
 
 | command | what it does |
 |---|---|
-| `/xray` | x-ray any brand from its website |
+| `/xray` | x-ray any brand from its homepage |
 | `/brand` | set up a brand, switch between brands (`new`, `switch`, `list`) |
 | `/strategy` | build the one-page strategy, or pressure-test the one you have |
 | `/voice` | build the brand's own voice skill from real posts (`build`), or check a draft (`check`) |
@@ -60,7 +60,7 @@ like a strategist friend who has opinions: direct, a bit dry, plain words. it gi
 
 so you know exactly what's happening on your machine:
 
-- `/xray` and brand setup read the public pages of the brand you give it, with whatever web tools your claude already has. no logins, no getting around blocks.
+- `/xray` and brand setup read the public pages of the brand you give it, with whatever browsing tools your claude already has. no logins, no getting around blocks.
 - the brand book and deck can be saved as pdf straight from your browser (print, then save as pdf).
 - everything it makes is saved in a `brands/` folder where you're working. nothing gets sent anywhere, and there are no accounts, no tracking, nothing running on my side.
 

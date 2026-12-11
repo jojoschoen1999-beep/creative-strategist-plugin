@@ -67,7 +67,7 @@ Signs that text could belong to anyone:
 - Wikipedia: Signs of AI writing (WikiProject AI Cleanup), including its caveat not to treat the signs alone as the problem.
 - Claudisms, a living banlist of AI-writing tells, with Claude-specific entries.
 - Plagly: How to tell if text was written by Claude (hedging, balance, structure posture).
-- Falia: How to spot an AI-built website (design and template-chrome tells; cites an Economist analysis on Claude's em dashes).
+- Falia: How to spot an AI-built homepage (design and template-chrome tells; cites an Economist analysis on Claude's em dashes).
 - Wright Mode: Everything Claude Design makes looks the same (design ban list and fixes).
 - Pixel Envy: The Claude Aesthetic, quoting Kyle Chayka in The New Yorker.
 - ProofAI and Cherryleaf on limits of style-based detection.

@@ -44,7 +44,7 @@ Read every sample in full. Take notes in a scratch file, not in chat. For each d
 - **Humour.** Type (self-roast, dry, absurd, puns, none) and how often.
 - **Specificity.** Do they name things (brands, places, numbers) or stay general?
 - **Stance.** Do they take sides? What do they make fun of? What do they never joke about?
-- **Per channel and per format.** How LinkedIn differs from Instagram, newsletter, website, email, and for product brands how a notification differs from a button, a hint or a store page. Length, structure, emoji, formality.
+- **Per channel and per format.** How LinkedIn differs from Instagram, newsletter, homepage, email, and for product brands how a notification differs from a button, a hint or a store page. Length, structure, emoji, formality.
 - **Formulas.** Sentence shapes that repeat ("X is not a personality", "we get it, you…"). Count them. A few formulas are part of a voice; a batch made only of them reads as a machine. Write a cap into the skill.
 - **Point of view.** Who or what the brand makes fun of, admires or argues against. Patterns describe the surface; the point of view explains why a line is in or out.
 - **Off samples.** What exactly makes them feel wrong.
