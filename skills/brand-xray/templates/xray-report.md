@@ -24,7 +24,7 @@ The page to fill for the X-ray report. Copy everything inside the code block bel
     --panel: #F2F1EE;
     --sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif; /* brand body font first, if found */
     --display: var(--sans); /* brand headline font first, if found */
-    --mono: ui-monospace, Menlo, Consolas, monospace; /* source URLs only */
+    --mono: ui-monospace, Menlo, Consolas, monospace; /* sources only */
   }
   @media (prefers-color-scheme: dark) {
     :root { --bg: #0F0F0E; --ink: #F3F2EE; --ink-2: #B4B2AA; --ink-3: #6F6D66; --line: #262623; --panel: #181816; }
@@ -234,7 +234,7 @@ The page to fill for the X-ray report. Copy everything inside the code block bel
 
   <footer>
     <div class="label">Sources, {{N}} pages</div>
-    <ul><li>{{URL}}</li></ul>
+    <ul><li>{{page address}}</li></ul>
     <div class="made">Quotes are exact and short. Everything else is our reading of public pages on {{DATE}}. Made with Creative Strategist.</div>
   </footer>
 

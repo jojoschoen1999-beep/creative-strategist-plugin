@@ -14,6 +14,6 @@ Versions, minimum size, clear space, what never to do with it.
 Photography, illustration, textures. What a typical on-brand image looks like, in words.
 
 ## References
-Links or files that show the look.
+Pictures or files that show the look.
 
 ## Do / don't

@@ -16,7 +16,7 @@ if it's your brand, the plugin can turn that report into a full brand workspace.
 
 | command | what it does |
 |---|---|
-| `/xray <url>` | x-ray any brand from its website |
+| `/xray` | x-ray any brand from its website |
 | `/brand` | set up a brand, switch between brands (`new`, `switch`, `list`) |
 | `/strategy` | build the one-page strategy, or pressure-test the one you have |
 | `/voice` | build the brand's own voice skill from real posts (`build`), or check a draft (`check`) |
@@ -62,14 +62,14 @@ so you know exactly what's happening on your machine:
 
 - `/xray` and brand setup read the public pages of the brand you give it, with whatever web tools your claude already has. no logins, no getting around blocks.
 - the brand book and deck can be saved as pdf straight from your browser (print, then save as pdf).
-- everything it makes is saved in a `brands/` folder where you're working. nothing gets sent anywhere, and there are no accounts, no tracking, no servers of mine.
+- everything it makes is saved in a `brands/` folder where you're working. nothing gets sent anywhere, and there are no accounts, no tracking, nothing running on my side.
 
 ## get it
 
-find creative strategist in the claude plugin directory, or see the docs at [zuvielejojos.xyz/creative-strategist](https://zuvielejojos.xyz/creative-strategist/docs).
+find creative strategist in the claude plugin directory.
 
 ## what's next
 
-more deck types, a post writer, a content calendar & a few other ideas in [ROADMAP.md](ROADMAP.md). if you build something with it or it says something stupid about your brand, tell me: [@zuvielejojos](https://www.instagram.com/zuvielejojos/) on instagram.
+more deck types, a post writer, a content calendar & a few other ideas in the roadmap file. if you build something with it or it says something stupid about your brand, tell me on instagram, i'm zuvielejojos there.
 
 bisous, jojo

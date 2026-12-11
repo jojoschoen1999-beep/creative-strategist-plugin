@@ -1,11 +1,11 @@
 ---
 name: brand-xray
-description: Brand X-ray. Give it any brand's website (and optionally its Instagram or LinkedIn) and get a one-page visual report in a few minutes: the voice in five traits with real quotes, voice sliders, how the positioning comes across today, three competitors and how it differs, gaps between channels, three quick wins, and three posts written in the brand's voice. Saves the report and seeds a brand workspace. Use when the user shares a URL and asks what we think of a brand, says "x-ray", "audit this brand", "analyse this website", "what's our voice", "how do we come across", or when someone is new to the plugin and has no brand yet.
+description: Brand X-ray. Give it any brand's website (and optionally its Instagram or LinkedIn) and get a one-page visual report in a few minutes: the voice in five traits with real quotes, voice sliders, how the positioning comes across today, three competitors and how it differs, gaps between channels, three quick wins, and three posts written in the brand's voice. Saves the report and seeds a brand workspace. Use when the user shares a website and asks what we think of a brand, says "x-ray", "audit this brand", "analyse this website", "what's our voice", "how do we come across", or when someone is new to the plugin and has no brand yet.
 ---
 
 # Brand X-ray
 
-The X-ray is the plugin's first impression: a URL in, a report worth sharing out, in one go. It must be **fast, specific and true**. Every claim in it points to something we actually read.
+The X-ray is the plugin's first impression: a website in, a report worth sharing out, in one go. It must be **fast, specific and true**. Every claim in it points to something we actually read.
 
 Talk to the user in the strategist's voice (`../brand-workspace/references/personality.md`).
 
@@ -19,7 +19,7 @@ Any brand works. If it isn't theirs, the report is still useful (a competitor te
 
 ## 1. Read
 
-You need web access (a fetch or browser tool). Without it, ask the user to paste the homepage, About page and 5 to 10 recent posts, and say the X-ray will be thinner.
+You need web access (a web reading or browser tool). Without it, ask the user to paste the homepage, About page and 5 to 10 recent posts, and say the X-ray will be thinner.
 
 Read, in this order, and stop when you have enough (about 10 pages total):
 
@@ -28,13 +28,13 @@ Read, in this order, and stop when you have enough (about 10 pages total):
 3. One or two product or service pages
 4. Pricing, if public
 5. Blog, newsletter or press: the 2 or 3 most recent
-6. Social: if the user gave a handle, or the site links one, read what's publicly visible (bio and recent post text). If a platform blocks reading, say so and move on: never log in, never get around a block.
+6. Social: if the user gave a handle, or the site points to one, read what's publicly visible (bio and recent post text). If a platform blocks reading, say so and move on: never log in, never get around a block.
 
 Many sites hide their best text behind clicks: tabs, accordions, "open this file" windows, carousels. If your tools can read the whole page text, not only what's on screen, use that; otherwise open those parts one by one. Count repeated words across all pages you read, not by feel.
 
 Only use what's public. If you happen to know something private about the brand (from the user's files or this conversation), you may raise it with the user, but mark it in the report as not from the public pages.
 
-Keep notes in a scratch file: the URL of each page, the lines worth quoting (exact text), claims and numbers, prices, the words the brand repeats, and the colours and fonts if visible (from the page's CSS).
+Keep notes in a scratch file: the address of each page, the lines worth quoting (exact text), claims and numbers, prices, the words the brand repeats, and the colours and fonts if visible (from the page's CSS).
 
 ## 2. Find competitors
 
@@ -77,7 +77,7 @@ Run the `de-slop` skill on the finished HTML before showing it: the scan for mec
 
 In chat, keep it to 3 or 4 lines: the single most interesting finding, the best quick win, and the file. Then offer the next step:
 
-- If it's their brand: "Want me to turn this into a full workspace? Then I can build your voice and strategy properly." Seed the workspace from your notes (brand.md, proof.md with the numbers you found and their URLs, visual.md with the colours and fonts, voice samples from the quotes) and continue with `brand-intake` for the gaps.
+- If it's their brand: "Want me to turn this into a full workspace? Then I can build your voice and strategy properly." Seed the workspace from your notes (brand.md, proof.md with the numbers you found and where each came from, visual.md with the colours and fonts, voice samples from the quotes) and continue with `brand-intake` for the gaps.
 - If it's not their brand: offer to X-ray theirs next, side by side.
 
 ## Rules

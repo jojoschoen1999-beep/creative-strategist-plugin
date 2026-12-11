@@ -32,7 +32,7 @@ Go sentence by sentence. For each change, note what kind of change it is:
 | **Formatting** | Emoji, line breaks, capitals, punctuation |
 | **Fact** | A correction: this goes to `proof.md`, not the voice |
 
-Ignore changes that are about the occasion, not the voice (a date, a name, a link).
+Ignore changes that are about the occasion, not the voice (a date, a name, a hashtag).
 
 ## 3. Find the pattern
 

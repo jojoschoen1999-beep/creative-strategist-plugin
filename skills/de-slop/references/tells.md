@@ -47,7 +47,7 @@ Overused AI vocabulary. Use only if the brand's own voice uses the word, and nev
 ## 5. Visual tells (pages, decks, documents)
 
 - **(Claude) The "Claude look":** cream or beige background, terracotta / rusty orange accent, large serif headline (often italic, with one highlighted word).
-- **(Claude) Template chrome:** a small all-caps, widely letter-spaced label above every heading; monospace small labels; middle-dot (·) separators; "01, 02, 03" on content that isn't a sequence; a big number with a small label as the opener; an arrow after every link or button; slightly tinted black.
+- **(Claude) Template chrome:** a small all-caps, widely letter-spaced label above every heading; monospace small labels; middle-dot (·) separators; "01, 02, 03" on content that isn't a sequence; a big number with a small label as the opener; an arrow after every button; slightly tinted black.
 - **(Claude) Newspaper layout:** hairline rules everywhere, square corners, dense columns. Also near-black background with one acid-green or vermilion accent.
 - **General AI web look:** purple or blue-to-purple gradients on white; Inter (or Roboto, Poppins, Montserrat, Open Sans) as the only font; big centred headline with two buttons and a logo row; three identical cards; every section in a rounded card with the same soft shadow; cards inside cards; emoji as icons; glow and frosted glass; fade-in on every section; hover effect on every card; stock photos of people at laptops.
 - The deeper problem: these are the *average* answer. "The neater it got, the more it looked like AI" (a designer's note). Designs that look made have one odd, specific, brand-only decision in them.

@@ -44,11 +44,11 @@ The page to fill for the brand book. Copy everything inside the code block below
   h1 { font: 600 clamp(64px, 12vw, 160px)/.9 var(--display); letter-spacing: -.045em; margin: 0 0 36px; }
   .cover p { font: 400 clamp(22px, 2.6vw, 30px)/1.3 var(--display); letter-spacing: -.015em; max-width: 30ch; margin: 0 0 56px; }
   .toc { display: grid; grid-template-columns: repeat(5, 1fr); border-top: 1px solid var(--line); }
-  .toc a { padding: 16px 0 0; color: var(--ink); text-decoration: none; font-size: 14px; }
+  .toc span { padding: 16px 0 0; color: var(--ink); text-decoration: none; font-size: 14px; }
   
-  section.ch { display: grid; grid-template-columns: 220px 1fr; gap: 40px; padding: 88px 0; border-bottom: 1px solid var(--line); }
-  section.ch > header { position: sticky; top: 24px; align-self: start; }
-  section.ch > header h2 { font: 500 15px/1.3 var(--display); margin: 6px 0 0; }
+  section.chapter { display: grid; grid-template-columns: 220px 1fr; gap: 40px; padding: 88px 0; border-bottom: 1px solid var(--line); }
+  section.chapter > header { position: sticky; top: 24px; align-self: start; }
+  section.chapter > header h2 { font: 500 15px/1.3 var(--display); margin: 6px 0 0; }
   .lede { font: 400 clamp(26px, 3vw, 38px)/1.22 var(--display); letter-spacing: -.025em; margin: 0 0 48px; max-width: 26ch; }
   h3 { margin: 56px 0 16px; }
   h3:first-child { margin-top: 0; }
@@ -84,7 +84,7 @@ The page to fill for the brand book. Copy everything inside the code block below
 
   .words { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
   .chips span { display: inline-block; padding: 6px 12px; margin: 0 6px 8px 0; border-radius: 99px; background: var(--panel); font-size: 14px; }
-  .chips.no span { background: none; border: 1px solid var(--line); color: var(--ink-3); text-decoration: line-through; }
+  .chips.dont span { background: none; border: 1px solid var(--line); color: var(--ink-3); text-decoration: line-through; }
 
   .ba { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); }
   .ba > div { padding: 20px 24px 22px 0; }
@@ -109,8 +109,8 @@ The page to fill for the brand book. Copy everything inside the code block below
 
   @media (max-width: 860px) {
     .wrap { padding: 0 22px; }
-    section.ch, footer { grid-template-columns: 1fr; gap: 20px; padding: 56px 0; }
-    section.ch > header { position: static; }
+    section.chapter, footer { grid-template-columns: 1fr; gap: 20px; padding: 56px 0; }
+    section.chapter > header { position: static; }
     .toc { grid-template-columns: repeat(3, 1fr); }
     .house .pillars, .cols, .types, .words { grid-template-columns: 1fr; }
     .house .pillar { border-right: 0; border-bottom: 1px solid var(--line); }
@@ -121,8 +121,8 @@ The page to fill for the brand book. Copy everything inside the code block below
     :root { --bg: #fff; }
     * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     .cover { min-height: 0; height: 96vh; break-after: page; }
-    section.ch { break-before: page; border: 0; padding-top: 24px; }
-    section.ch > header { position: static; }
+    section.chapter { break-before: page; border: 0; padding-top: 24px; }
+    section.chapter > header { position: static; }
     .rule, .ba, .swatch, .house, .col, .type, tr { break-inside: avoid; }
   }
 </style>
@@ -139,15 +139,15 @@ The page to fill for the brand book. Copy everything inside the code block below
     <h1>{{BRAND}}</h1>
     <p>{{One-sentence description from brand.md.}}</p>
     <nav class="toc">
-      <a href="#who">Who we are</a>
-      <a href="#strategy">Strategy</a>
-      <a href="#voice">Voice</a>
-      <a href="#look">Look</a>
-      <a href="#proof">Proof</a>
+      <span>Who we are</span>
+      <span>Strategy</span>
+      <span>Voice</span>
+      <span>Look</span>
+      <span>Proof</span>
     </nav>
   </div>
 
-  <section class="ch" id="who">
+  <section class="chapter" id="who">
     <header><h2>Who we are</h2></header>
     <div>
       <p class="lede">{{Origin story in 2–4 sentences, real details.}}</p>
@@ -156,7 +156,7 @@ The page to fill for the brand book. Copy everything inside the code block below
     </div>
   </section>
 
-  <section class="ch" id="strategy">
+  <section class="chapter" id="strategy">
     <header><h2>Strategy on a page</h2></header>
     <div>
       <h3 class="label">The insight</h3>
@@ -185,7 +185,7 @@ The page to fill for the brand book. Copy everything inside the code block below
     </div>
   </section>
 
-  <section class="ch" id="voice">
+  <section class="chapter" id="voice">
     <header><h2>How we sound</h2></header>
     <div>
       <p class="lede">{{The voice as a person, 1–2 sentences.}}</p>
@@ -195,7 +195,7 @@ The page to fill for the brand book. Copy everything inside the code block below
       <h3 class="label">Words</h3>
       <div class="words">
         <div><p class="muted">We say</p><div class="chips">{{<span>word</span> …}}</div></div>
-        <div><p class="muted">We don't say</p><div class="chips no">{{<span>word</span> …}}</div></div>
+        <div><p class="muted">We don't say</p><div class="chips dont">{{<span>word</span> …}}</div></div>
       </div>
       <h3 class="label">Not this, this</h3>
       <div class="ba"><div class="before"><div class="label">Not this</div><p>{{generic version}}</p></div><div class="after"><div class="label">This</div><p>{{on-voice version}}</p></div></div>
@@ -207,7 +207,7 @@ The page to fill for the brand book. Copy everything inside the code block below
     </div>
   </section>
 
-  <section class="ch" id="look">
+  <section class="chapter" id="look">
     <header><h2>How we look</h2></header>
     <div>
       <p class="lede">{{The visual idea in one sentence.}}</p>
@@ -228,7 +228,7 @@ The page to fill for the brand book. Copy everything inside the code block below
     </div>
   </section>
 
-  <section class="ch" id="proof">
+  <section class="chapter" id="proof">
     <header><h2>What we can say</h2></header>
     <div>
       <p class="lede">Facts we can use in public. If it's not here, check before you say it.</p>

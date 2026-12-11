@@ -9,7 +9,7 @@ The X-ray, the brand book and the strategy deck share one quiet base so the bran
 - Labels are small, grey and in sentence case.
 - Big, tight headlines. Body at 15 to 17px.
 - Automatic dark mode on screen. Print is always light.
-- No external requests: no web fonts loaded from a server, no images from the web, no scripts except the deck's navigation.
+- Everything lives in the one file: fonts from the reader's own computer, no outside images, no scripts except the deck's slide controls.
 
 ## What the base avoids on purpose
 
@@ -19,7 +19,7 @@ These are the most recognised signs of an AI-made page in 2026 (see `../../de-sl
 - "01, 02, 03" on sections that aren't a sequence; a big number with a small label as decoration
 - Inter (or Roboto, Poppins, Montserrat) as the first font
 - Cream or beige backgrounds with a terracotta or orange accent; purple gradients
-- Highlighted words in headlines; italic serif headlines; arrows after every link
+- Highlighted words in headlines; italic serif headlines; an arrow after every button
 - Every section in a rounded card with a soft shadow; emoji as icons
 
 A brand that really uses one of these (its colours are cream and orange, its font is Inter) keeps it: add it to `voice/allow.txt` so de-slop doesn't flag it.

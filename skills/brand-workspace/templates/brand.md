@@ -17,7 +17,7 @@ Why it exists. Who started it and what made them start. Real details only.
 ## Where it shows up
 Channels and handles, with rough audience size and what each is used for.
 
-| Channel | Handle / URL | Audience | Role |
+| Channel | Handle or address | Audience | Role |
 |---|---|---|---|
 
 ## People
