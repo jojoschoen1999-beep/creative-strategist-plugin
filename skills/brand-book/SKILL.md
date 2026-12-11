@@ -49,13 +49,7 @@ Run the `de-slop` skill on the HTML before making the PDF. A brand book full of 
 
 ## 5. PDF
 
-If a headless browser is available (Chrome, Chromium or Edge), print the page to PDF next to the HTML:
-
-```bash
-"<chrome path>" --headless=new --no-pdf-header-footer --print-to-pdf="<out>.pdf" "file://<path>.html"
-```
-
-On macOS Chrome is usually at `/Applications/Google Chrome.app/Contents/MacOS/Google Chrome`. If no browser is available, tell the user to open the HTML and use Print → Save as PDF; the page already has print styles.
+If you have a way to print a page to PDF (a browser you can control), save a PDF of the page next to the HTML. Otherwise tell the user to open the HTML and use Print, then Save as PDF: the page already has print styles.
 
 ## 6. Hand over
 

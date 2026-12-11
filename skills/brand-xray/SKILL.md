@@ -1,6 +1,6 @@
 ---
 name: brand-xray
-description: Brand X-ray. Give it any brand's website (and optionally its Instagram or LinkedIn) and get a one-page visual report in a few minutes: the voice in five traits with real quotes, voice sliders, how the positioning comes across today, three competitors and how it differs, gaps between channels, three quick wins, and three posts written in the brand's voice. Saves the report and seeds a brand workspace. Use when the user shares a URL and asks what we think of a brand, says "x-ray", "audit this brand", "analyse this website", "what's our voice", "how do we come across", or when someone has just installed the plugin and has no brand yet.
+description: Brand X-ray. Give it any brand's website (and optionally its Instagram or LinkedIn) and get a one-page visual report in a few minutes: the voice in five traits with real quotes, voice sliders, how the positioning comes across today, three competitors and how it differs, gaps between channels, three quick wins, and three posts written in the brand's voice. Saves the report and seeds a brand workspace. Use when the user shares a URL and asks what we think of a brand, says "x-ray", "audit this brand", "analyse this website", "what's our voice", "how do we come across", or when someone is new to the plugin and has no brand yet.
 ---
 
 # Brand X-ray
@@ -30,7 +30,7 @@ Read, in this order, and stop when you have enough (about 10 pages total):
 5. Blog, newsletter or press: the 2 or 3 most recent
 6. Social: if the user gave a handle, or the site links one, read what's publicly visible (bio and recent post text). If a platform blocks reading, say so and move on: never log in, never get around a block.
 
-Many sites hide their best text behind clicks: tabs, accordions, "open this file" windows, carousels. If you can run script in the page, read the whole page text (all of `document.body`), not only what's on screen; otherwise open those parts one by one. Count repeated words across all pages you read, not by feel.
+Many sites hide their best text behind clicks: tabs, accordions, "open this file" windows, carousels. If your tools can read the whole page text, not only what's on screen, use that; otherwise open those parts one by one. Count repeated words across all pages you read, not by feel.
 
 Only use what's public. If you happen to know something private about the brand (from the user's files or this conversation), you may raise it with the user, but mark it in the report as not from the public pages.
 

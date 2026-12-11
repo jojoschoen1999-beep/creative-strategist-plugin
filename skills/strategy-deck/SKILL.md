@@ -50,7 +50,7 @@ Show the storyline as a numbered list of headlines and get a yes before building
 - Numbers and claims come only from `proof.md` (status OK). Anything else is labelled "to confirm" or left out.
 - Self-contained: no external requests. The small navigation script is already in the template.
 
-Save as `brands/<slug>/strategy-deck-YYYY-MM-DD.html`. Export a PDF with a headless browser if available (same command as in `brand-book`), which prints one slide per page at 16:9.
+Save as `brands/<slug>/strategy-deck-YYYY-MM-DD.html`. Save a PDF too if you can print pages to PDF (as in `brand-book`), which prints one slide per page at 16:9.
 
 **PowerPoint or Google Slides:** if a skill for that format is available in this session, use it with the agreed storyline, the brand's colours and fonts, and the same one-point-per-slide rule. If none is available, build the web deck and say how to import the PDF.
 

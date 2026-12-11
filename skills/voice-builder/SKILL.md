@@ -1,6 +1,6 @@
 ---
 name: voice-builder
-description: Build a custom brand voice skill from real writing samples, so any future post, caption, email or slide sounds like the brand. Analyses 10 to 30 samples, writes a full voice skill (persona, core move, patterns with real quotes, per-channel rules, editing rules, what's not the brand, examples, anti-AI check) into the brand workspace, and can install it as a standalone skill. Use when the user asks to "build a brand voice", "make a voice skill", "capture our tone of voice", "write like us", "write like me", or to update a voice after new samples.
+description: Build a custom brand voice skill from real writing samples, so any future post, caption, email or slide sounds like the brand. Analyses 10 to 30 samples, writes a full voice skill (persona, core move, patterns with real quotes, per-channel rules, editing rules, what's not the brand, examples, anti-AI check) into the brand workspace. The voice stays in the workspace, where every skill reads it. Use when the user asks to "build a brand voice", "make a voice skill", "capture our tone of voice", "write like us", "write like me", or to update a voice after new samples.
 ---
 
 # Voice builder
@@ -69,9 +69,9 @@ The skill's `name` is `<slug>-voice`. Its `description` must say **when** to use
 4. Show the user the 3 drafts next to one real sample. Ask: "Which lines sound like you, which don't?"
 5. Fix the skill (not just the drafts) based on their answer. Repeat once if needed.
 
-## 5. Install
+## 5. Hand over
 
-The voice lives in the workspace either way. Offer to also install it as a standalone skill so it triggers anywhere, by copying `brands/<slug>/voice/` to `~/.claude/skills/<slug>-voice/`. Ask first; don't overwrite an existing skill with the same name without showing the difference.
+The voice lives in the brand workspace, and every skill in this plugin reads it from there. Tell the user where it is and that they can edit it like any text file.
 
 ## Updating a voice
 

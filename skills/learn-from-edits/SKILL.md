@@ -68,8 +68,6 @@ Only save what they agree to. Then:
 - **Facts** go into `proof.md` with their source.
 - Add one line to `learnings.md`: "2026-12-10: learned 2 rules from the Instagram edit (cut explainers; people not customers)."
 
-If the voice skill is also installed as a standalone skill (in `~/.claude/skills/<slug>-voice/`), ask whether to update that copy too.
-
 ## 5. Keep score
 
 At the top of `voice/edits.md`, keep a small tally: drafts compared, average share of words the user changed. If the share goes down over time, say so now and then: it's the proof the voice is learning. If it doesn't go down after 5 edits, suggest rebuilding the voice with `voice-builder`.

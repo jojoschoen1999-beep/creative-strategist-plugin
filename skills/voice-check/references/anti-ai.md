@@ -62,7 +62,7 @@ delve, tapestry, testament, realm, landscape (figurative), intricate, pivotal, c
 
 ## 4. Structure
 
-- Hook → three tidy lessons → moral → engagement question.
+- Opening line → three tidy lessons → moral → engagement question.
 - Always exactly 3 or 5 points.
 - A summary that repeats what was just said.
 - No specifics: no names, prices, places, numbers, times. AI writes "a local café"; people write the café's name.

@@ -15,5 +15,11 @@
     "decks",
     "creative"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "homepage": "https://zuvielejojos.xyz/creative-strategist",
+  "repository": "https://github.com/jojoschoen1999-beep/creative-strategist-plugin",
+  "documentationUrl": "https://zuvielejojos.xyz/creative-strategist/docs",
+  "supportUrl": "https://zuvielejojos.xyz/creative-strategist/support",
+  "privacyPolicyUrl": "https://zuvielejojos.xyz/creative-strategist/privacy",
+  "termsOfServiceUrl": "https://zuvielejojos.xyz/creative-strategist/terms"
 }

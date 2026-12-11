@@ -64,10 +64,10 @@ Signs that text could belong to anyone:
 
 ## Sources
 
-- Wikipedia: [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) (WikiProject AI Cleanup), including its caveat not to treat the signs alone as the problem.
-- [Claudisms](https://claudisms.ai/), a living banlist of AI-writing tells, with Claude-specific entries.
-- Plagly: [How to tell if text was written by Claude](https://plagly.ai/blog/how-to-tell-if-text-was-written-by-claude) (hedging, balance, structure posture).
-- Falia: [How to spot an AI-built website](https://falia.co/en/insights/web-design/spot-ai-built-website/) (design and template-chrome tells; cites an Economist analysis on Claude's em dashes).
-- Wright Mode: [Everything Claude Design makes looks the same](https://wrightmode.substack.com/p/everything-claude-design-makes-looks) (design ban list and fixes).
-- Pixel Envy: [The Claude Aesthetic](https://pxlnv.com/linklog/claude-aesthetic/), quoting Kyle Chayka in The New Yorker.
-- [ProofAI](https://proofai.in/blog/how-to-tell-if-claude-wrote-a-text) and [Cherryleaf](https://www.cherryleaf.com/2026/02/indicators-that-suggest-something-was-written-by-ai/) on limits of style-based detection.
+- Wikipedia: Signs of AI writing (WikiProject AI Cleanup), including its caveat not to treat the signs alone as the problem.
+- Claudisms, a living banlist of AI-writing tells, with Claude-specific entries.
+- Plagly: How to tell if text was written by Claude (hedging, balance, structure posture).
+- Falia: How to spot an AI-built website (design and template-chrome tells; cites an Economist analysis on Claude's em dashes).
+- Wright Mode: Everything Claude Design makes looks the same (design ban list and fixes).
+- Pixel Envy: The Claude Aesthetic, quoting Kyle Chayka in The New Yorker.
+- ProofAI and Cherryleaf on limits of style-based detection.

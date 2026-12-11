@@ -6,11 +6,7 @@ i built it because i kept writing the same brand books, voice guides and strateg
 
 ## start here
 
-install it (see below), open claude code in any folder and type:
-
-```
-/xray https://any-brand.com
-```
+add it to claude code, open any folder, type `/xray` and paste a brand's website.
 
 yours, a client's, a brand you're secretly jealous of. a few minutes later you get a one-page report: how the brand sounds (with real quotes), where it sits next to 3 competitors, where it contradicts itself, 3 quick wins and 3 posts written in its voice.
 
@@ -65,18 +61,12 @@ like a strategist friend who has opinions: direct, a bit dry, plain words. it gi
 so you know exactly what's happening on your machine:
 
 - `/xray` and brand setup read the public pages of the brand you give it, with whatever web tools your claude already has. no logins, no getting around blocks.
-- the brand book and deck can be saved as pdf with the chrome on your computer, if you have it.
+- the brand book and deck can be saved as pdf straight from your browser (print, then save as pdf).
 - everything it makes is saved in a `brands/` folder where you're working. nothing gets sent anywhere, and there are no accounts, no tracking, no servers of mine.
 
-## install
+## get it
 
-in claude code:
-
-```
-/plugin marketplace add jojoschoen1999-beep/creative-strategist-plugin
-/plugin install creative-strategist@creative-strategist
-```
-
+find creative strategist in the claude plugin directory, or see the docs at [zuvielejojos.xyz/creative-strategist](https://zuvielejojos.xyz/creative-strategist/docs).
 
 ## what's next
 
